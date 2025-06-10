@@ -12,3 +12,4 @@ Fix formatting in usage section
 Update project title casing
 Add roadmap section
 Add badges to README
+Polish wording in description
