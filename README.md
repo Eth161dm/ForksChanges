@@ -8,3 +8,4 @@ Add prerequisites section
 Update installation with examples
 Add contribution guidelines
 Add license info
+Fix formatting in usage section
