@@ -2,3 +2,4 @@
 Add short description
 Add installation section
 Add usage section
+Fix typo in description
