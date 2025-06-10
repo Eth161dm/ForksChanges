@@ -4,3 +4,4 @@ Add installation section
 Add usage section
 Fix typo in description
 Format markdown headers
+Add prerequisites section
