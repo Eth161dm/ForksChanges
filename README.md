@@ -11,3 +11,4 @@ Add license info
 Fix formatting in usage section
 Update project title casing
 Add roadmap section
+Add badges to README
