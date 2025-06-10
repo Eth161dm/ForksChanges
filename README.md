@@ -7,3 +7,4 @@ Format markdown headers
 Add prerequisites section
 Update installation with examples
 Add contribution guidelines
+Add license info
